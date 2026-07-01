@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**joannaaruljeeva/joannaaruljeeva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Joanna, a computer science student interested in AI, computational physics, and building things that make a difference.
 
-Here are some ideas to get you started:
+Right now I'm researching avian magnetoreception with Python and QuTiP, exploring how quantum mechanics may help birds navigate.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Outside of research, you'll usually find me building software, tutoring, or starting another side project.
+
+My favorite tools are Python, C++, Java, TypeScript, React, Next.js, QuTiP, and Git.
+
+### Fun Facts
+
+- Summer is my favorite season (beach days >)
+- Ice cream, sushi, Açai bowls, and Wingstop are my go to.
+- **Hobbies**: gym, building things, playing the piano
